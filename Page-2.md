@@ -1,3 +1,3 @@
 This is the second page.
 
-Home
+[Home](https://github.com/electronsmith/electronsmith/wiki)
