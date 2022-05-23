@@ -1,5 +1,5 @@
 Welcome to the electronsmith wiki!
 
-Test document 1.
+Test Document.
 
-Link to new page.
+[Page 2 Link](~/electronsmith/wiki/Page-2).
